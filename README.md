@@ -66,16 +66,16 @@
 
 <div align="center">
 
-<a href="https://github.com/naruyaizumi">
+<a href="https://github.com/RamzzzMD">
   <img src="https://img.shields.io/badge/open--source-2d2d2d?style=flat-square&labelColor=2d2d2d&logo=github&logoColor=white" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=naruyaizumi&color=2d2d2d&style=flat-square&label=visitors" />
-<img src="https://img.shields.io/github/followers/naruyaizumi?color=2d2d2d&style=flat-square&label=followers" />
-<img src="https://img.shields.io/github/stars/naruyaizumi?color=2d2d2d&style=flat-square&label=stars" />
+<img src="https://komarev.com/ghpvc/?username=RamzzzMD&color=2d2d2d&style=flat-square&label=visitors" />
+<img src="https://img.shields.io/github/followers/RamzzzMD?color=2d2d2d&style=flat-square&label=followers" />
+<img src="https://img.shields.io/github/stars/RamzzzMD?color=2d2d2d&style=flat-square&label=stars" />
 
 <br>
 
-<sub>© 2025 naruyaizumi</sub>
+<sub>© 2026ranzz</sub>
 
 </div>
 
