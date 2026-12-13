@@ -25,15 +25,15 @@
 
 ```javascript
   /*    
-      ナルヤ イズミ
+      ラムダン
       ─────────────
-      2004.09.18 • 21
+      2007.10.02 • 20
   */
 
 (async () => {
   const identity = {
     name: "ranzz",
-    born: new Date(2004, 8, 18),
+    born: new Date(2007, 10, 02),
     get age() {
       const now = new Date();
       return now.getFullYear() - this.born.getFullYear();
